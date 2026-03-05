@@ -1,0 +1,17 @@
+# Python bytecode (created when you run scripts)
+__pycache__/
+*.py[cod]
+
+# Virtual Environments (Even if you don't use one now, keep this)
+venv/
+.venv/
+env/
+
+# Editor Settings
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
